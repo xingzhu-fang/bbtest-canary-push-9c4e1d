@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "canary-mkt": {
+      "source": {
+        "source": "github",
+        "repo": "xingzhu-fang/canary-marketplace"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "canary-plugin@canary-mkt": true
+  }
+}
